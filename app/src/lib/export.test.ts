@@ -24,7 +24,7 @@ describe("buildExports", () => {
     const { participantsCsv } = buildExports(seed());
     const [header, row] = participantsCsv.trim().split("\n");
     expect(header).toBe(
-      "participant_id,prolific_pid,surface,modality,created_at,completed_at,completed,attention_check_passed,min_dwell_flag"
+      "participant_id,prolific_pid,surface,modality,created_at,completed_at,completed,attention_check_passed,min_dwell_flag,units_seen"
     );
     const cols = row.split(",");
     expect(cols[1]).toBe("PID-X");
@@ -33,6 +33,21 @@ describe("buildExports", () => {
     expect(cols[6]).toBe("1"); // completed
     expect(cols[7]).toBe("1"); // attention check passed
     expect(cols[8]).toBe("1"); // min dwell flag raised (4 s task)
+    expect(cols[9]).toBe("2"); // the unit was seen in two topics
+  });
+
+  it("counts units_seen once per topic, and 0 for someone who never saw one", () => {
+    const db = createDb(":memory:");
+    const a = getOrAssign(db, "PID-A", { force: { surface: "feed", modality: "video" } });
+    const b = getOrAssign(db, "PID-B", { force: { surface: "feed", modality: "video" } });
+    insertEvents(db, a.id, [
+      { ts: 1000, type: "unit_impression", payload: { packId: "delta-demo" } },
+      { ts: 2000, type: "unit_impression", payload: { packId: "delta-demo" } }, // a reload logs it again
+      { ts: 30000, type: "task_complete", payload: { packId: "delta-demo" } },
+    ]);
+    insertEvents(db, b.id, [{ ts: 30000, type: "task_complete", payload: { packId: "delta-demo" } }]);
+    const rows = buildExports(db).participantsCsv.trim().split("\n").slice(1).map((r) => r.split(","));
+    expect(rows.map((r) => r[9])).toEqual(["1", "0"]);
   });
 
   it("produces events csv with one row per event", () => {

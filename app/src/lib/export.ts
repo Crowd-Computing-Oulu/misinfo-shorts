@@ -45,6 +45,7 @@ export function buildExports(db: Db): { participantsCsv: string; eventsCsv: stri
       "completed",
       "attention_check_passed",
       "min_dwell_flag",
+      "units_seen",
     ],
   ];
 
@@ -81,6 +82,7 @@ export function buildExports(db: Db): { participantsCsv: string; eventsCsv: stri
       p.completed_at ? 1 : 0,
       attentionPassed,
       minDwellFlag,
+      impressions.size, // topics whose unit was at least half visible
     ]);
   }
 

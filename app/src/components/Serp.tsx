@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Pack } from "@/lib/pack";
 import type { Modality } from "@/lib/conditions";
 import { log } from "@/lib/logger";
+import LockedDialog from "./LockedDialog";
 import ShortsUnit from "./ShortsUnit";
 import styles from "./serp.module.css";
 
@@ -139,16 +140,17 @@ export default function Serp({ pack, modality, onComplete }: SurfaceProps) {
       </div>
 
       {modalUrl && (
-        <div className={styles.modalOverlay} onClick={() => setModalUrl(null)}>
-          <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
-            <strong>External sites are disabled in this study.</strong>
-            <p>
-              In a real search you would now visit <em>{domainOf(modalUrl).domain}</em>. For this study, please
-              continue exploring the results page.
-            </p>
-            <button onClick={() => setModalUrl(null)}>Back to results</button>
-          </div>
-        </div>
+        <LockedDialog
+          title="External sites are disabled in this study."
+          backLabel="Back to results"
+          onClose={() => setModalUrl(null)}
+          classes={{ overlay: styles.modalOverlay, modal: styles.modal }}
+        >
+          <p>
+            In a real search you would now visit <em>{domainOf(modalUrl).domain}</em>. For this study, please
+            continue exploring the results page.
+          </p>
+        </LockedDialog>
       )}
     </div>
   );

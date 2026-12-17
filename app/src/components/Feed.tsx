@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { itemPayload, rankedItems } from "@/lib/feed";
 import { log } from "@/lib/logger";
+import LockedDialog from "./LockedDialog";
 import ShortsUnit from "./ShortsUnit";
 import FeedPost, { type FeedEmit, type LockedModalTarget } from "./FeedPost";
 import type { SurfaceProps } from "./Serp";
@@ -85,13 +86,14 @@ export default function Feed({ pack, modality, onComplete }: SurfaceProps) {
       </main>
 
       {locked && (
-        <div className={styles.modalOverlay} onClick={() => setLocked(null)}>
-          <div className={styles.modal} onClick={(e) => e.stopPropagation()} data-testid="feed-locked-modal" role="dialog">
-            <strong>External content is disabled in this study.</strong>
-            <p>In a real feed you would now open {LOCKED_COPY[locked]}. For this study, please keep scrolling the feed.</p>
-            <button onClick={() => setLocked(null)}>Back to feed</button>
-          </div>
-        </div>
+        <LockedDialog
+          title="External content is disabled in this study."
+          backLabel="Back to feed"
+          onClose={() => setLocked(null)}
+          classes={{ overlay: styles.modalOverlay, modal: styles.modal }}
+        >
+          <p>In a real feed you would now open {LOCKED_COPY[locked]}. For this study, please keep scrolling the feed.</p>
+        </LockedDialog>
       )}
     </div>
   );

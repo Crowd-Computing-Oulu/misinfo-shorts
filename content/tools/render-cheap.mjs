@@ -7,7 +7,8 @@
 // "auto" video source prefers those and falls back to this one.
 //
 // Per pack it writes video-cheap.mp4 (720x1280, h264, faststart), poster-cheap.jpg,
-// captions-cheap.vtt, and a renditions.video.variants.cheap block with the
+// captions-cheap.vtt (kept as a transcript, the app does not load it, since the
+// captions are burned in), and a renditions.video.variants.cheap block with the
 // duration, voice, model and render time. Speech and alignment are cached under
 // content/.cache/render-cheap/<id>/ keyed by the script text, so re-running
 // after a card redesign does not re-spend quota.
@@ -188,7 +189,7 @@ for (const id of ids) {
       src: "video-cheap.mp4",
       poster: "poster-cheap.jpg",
       durationS,
-      captionsVtt: "captions-cheap.vtt",
+      // no captionsVtt, since the captions are burned in and a track would show them twice
       voiceId: config.voiceId,
       ttsModel: config.ttsModel,
       renderedAt: new Date().toISOString(),

@@ -33,7 +33,9 @@ function ensureStarted() {
   if (timer === null) timer = setInterval(() => flush(), FLUSH_INTERVAL_MS);
   if (!listenersBound && typeof document !== "undefined") {
     listenersBound = true;
-    document.addEventListener("visibilitychange", () => {
+    // On window, where the event arrives after every document listener, so a
+    // dwell span that FeedPost closes on hide is already in this beacon.
+    window.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "hidden") flush(true);
     });
     window.addEventListener("pagehide", () => flush(true));

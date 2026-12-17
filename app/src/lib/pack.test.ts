@@ -20,7 +20,7 @@ const base = (variants?: Pack["renditions"]["video"]["variants"]): Pack =>
 
 const hey = { src: "video-heygen.mp4", poster: "poster-heygen.jpg", durationS: 48 };
 const rep = { src: "video-replicate.mp4", poster: "poster-replicate.jpg", durationS: 52, captionsVtt: "captions-replicate.vtt" };
-const cheap = { src: "video-cheap.mp4", poster: "poster-cheap.jpg", durationS: 41, captionsVtt: "captions-cheap.vtt" };
+const cheap = { src: "video-cheap.mp4", poster: "poster-cheap.jpg", durationS: 41 }; // captions burned in, so no track
 
 describe("resolveVideoSource", () => {
   it("auto prefers heygen, then replicate, then cheap, then placeholder", () => {
@@ -32,7 +32,8 @@ describe("resolveVideoSource", () => {
   });
 
   it("cheap can be chosen explicitly and falls back like the others", () => {
-    expect(resolveVideoSource(base({ cheap }), "cheap").renditions.video.captionsVtt).toBe("captions-cheap.vtt");
+    expect(resolveVideoSource(base({ cheap }), "cheap").renditions.video.activeVariant).toBe("cheap");
+    expect(resolveVideoSource(base({ cheap }), "cheap").renditions.video.captionsVtt).toBeUndefined();
     expect(resolveVideoSource(base({ heygen: hey }), "cheap").renditions.video.activeVariant).toBe("placeholder");
   });
 

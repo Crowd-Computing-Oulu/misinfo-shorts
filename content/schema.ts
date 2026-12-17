@@ -9,7 +9,7 @@ export const VideoVariantSchema = z.object({
   src: z.string(),
   poster: z.string(),
   durationS: z.number().positive(),
-  captionsVtt: z.string().optional(), // WebVTT sidecar, rendered as a <track>
+  captionsVtt: z.string().optional(), // WebVTT sidecar, rendered as a <track>; leave out when captions are burned in
   heygenVideoId: z.string().optional(),
   predictions: z.array(z.string()).optional(), // replicate prediction ids
   voiceId: z.string().optional(), // cheap pipeline: ElevenLabs voice
