@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font-family: system-ui, sans-serif; padding: 14px; width: 220px; }
+      label { display: block; font-size: 13px; margin-bottom: 6px; }
+      select { width: 100%; padding: 6px; }
+      p { font-size: 11.5px; color: #666; }
+    </style>
+  </head>
+  <body>
+    <label for="modality">Fact-check format (demo)</label>
+    <select id="modality">
+      <option value="video">Short video</option>
+      <option value="carousel">Carousel</option>
+      <option value="infographic">Infographic</option>
+      <option value="text">Text</option>
+    </select>
+    <p>Applies on the next Google search that matches a bundled topic.</p>
+    <script src="popup.js"></script>
+  </body>
+</html>

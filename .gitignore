@@ -1,0 +1,19 @@
+node_modules/
+.next/
+data/
+extension/dist/
+extension/packs/
+app/public/packs/
+app/.study/
+app/test-results/
+
+# real study content, never committed here
+private/
+CLAUDE.local.md
+
+.DS_Store
+*.log
+.playwright-mcp/
+.env*
+content/.cache/
+__pycache__/

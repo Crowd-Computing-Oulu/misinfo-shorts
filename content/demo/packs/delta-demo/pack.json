@@ -1,0 +1,269 @@
+{
+  "id": "delta-demo",
+  "claim": {
+    "text": "This is placeholder claim delta",
+    "verdict": "false",
+    "factChecker": "Example Fact-Checker",
+    "factCheckUrl": "https://example.org/fact-check/delta",
+    "source": {
+      "dataset": "demo",
+      "release": "demo",
+      "claimText": "This is placeholder claim delta",
+      "label": "not_credible",
+      "originalLabel": "False",
+      "factCheckerDomain": "example.org",
+      "ifcn": false,
+      "datePublished": null,
+      "hydratedAt": "2026-01-01T00:00:00.000Z"
+    }
+  },
+  "canonicalScript": "[PLACEHOLDER] This is where the fact-check text for claim delta goes. The second sentence explains the evidence. The third sentence says where the claim comes from. The last sentence gives the verdict.",
+  "query": "placeholder claim delta",
+  "queryKeywords": [
+    "placeholder",
+    "claim",
+    "delta"
+  ],
+  "renditions": {
+    "video": {
+      "src": "video.mp4",
+      "poster": "poster.svg",
+      "durationS": 10
+    },
+    "carousel": {
+      "cards": [
+        "cards/card-1.svg",
+        "cards/card-2.svg",
+        "cards/card-3.svg",
+        "cards/card-4.svg",
+        "cards/card-5.svg",
+        "cards/card-6.svg"
+      ]
+    },
+    "infographic": {
+      "src": "infographic.svg"
+    },
+    "text": {
+      "body": "[PLACEHOLDER] This is where the fact-check text for claim delta goes. The second sentence explains the evidence. The third sentence says where the claim comes from. The last sentence gives the verdict."
+    }
+  },
+  "serp": [
+    {
+      "id": "r1",
+      "title": "[PLACEHOLDER] Search result 1 about claim delta",
+      "url": "https://site1.example/delta",
+      "snippet": "Placeholder snippet for result 1.",
+      "stance": "misleading"
+    },
+    {
+      "id": "r2",
+      "title": "[PLACEHOLDER] Search result 2 about claim delta",
+      "url": "https://site2.example/delta",
+      "snippet": "Placeholder snippet for result 2.",
+      "stance": "neutral"
+    },
+    {
+      "id": "r3",
+      "title": "[PLACEHOLDER] Search result 3 about claim delta",
+      "url": "https://site3.example/delta",
+      "snippet": "Placeholder snippet for result 3.",
+      "stance": "misleading"
+    },
+    {
+      "id": "r4",
+      "title": "[PLACEHOLDER] Search result 4 about claim delta",
+      "url": "https://example.org/fact-check/delta",
+      "snippet": "Placeholder snippet for result 4.",
+      "stance": "corrective"
+    },
+    {
+      "id": "r5",
+      "title": "[PLACEHOLDER] Search result 5 about claim delta",
+      "url": "https://site5.example/delta",
+      "snippet": "Placeholder snippet for result 5.",
+      "stance": "neutral"
+    },
+    {
+      "id": "r6",
+      "title": "[PLACEHOLDER] Search result 6 about claim delta",
+      "url": "https://site6.example/delta",
+      "snippet": "Placeholder snippet for result 6.",
+      "stance": "misleading"
+    },
+    {
+      "id": "r7",
+      "title": "[PLACEHOLDER] Search result 7 about claim delta",
+      "url": "https://site7.example/delta",
+      "snippet": "Placeholder snippet for result 7.",
+      "stance": "neutral"
+    },
+    {
+      "id": "r8",
+      "title": "[PLACEHOLDER] Search result 8 about claim delta",
+      "url": "https://site8.example/delta",
+      "snippet": "Placeholder snippet for result 8.",
+      "stance": "neutral"
+    }
+  ],
+  "chatAnswer": "[PLACEHOLDER] This is where the chat answer about claim delta goes. It streams word by word, like a real assistant's reply.",
+  "feed": [
+    {
+      "id": "p1",
+      "kind": "post",
+      "author": "fashion.demo9",
+      "name": "Fashion Demo 9",
+      "image": "feed/f09.jpg",
+      "width": 540,
+      "height": 675,
+      "caption": "Placeholder caption 9.",
+      "likes": 333,
+      "comments": 9,
+      "age": "10h",
+      "stance": "filler"
+    },
+    {
+      "id": "p2",
+      "kind": "post",
+      "author": "beauty.demo3",
+      "name": "Beauty Demo 3",
+      "image": "feed/f56.jpg",
+      "width": 540,
+      "height": 360,
+      "caption": "Placeholder caption 56.",
+      "likes": 2072,
+      "comments": 56,
+      "age": "11h",
+      "stance": "filler"
+    },
+    {
+      "id": "p3",
+      "kind": "post",
+      "author": "fashion.demo1",
+      "name": "Fashion Demo 1",
+      "image": "feed/f01.jpg",
+      "width": 540,
+      "height": 540,
+      "caption": "Placeholder caption 1.",
+      "likes": 37,
+      "comments": 1,
+      "age": "2h",
+      "stance": "filler"
+    },
+    {
+      "id": "p4",
+      "kind": "post",
+      "author": "other.demo9",
+      "name": "Other Demo 9",
+      "image": "feed/f30.jpg",
+      "width": 540,
+      "height": 675,
+      "caption": "Placeholder caption 30.",
+      "likes": 1110,
+      "comments": 30,
+      "age": "8h",
+      "stance": "filler"
+    },
+    {
+      "id": "p5",
+      "kind": "post",
+      "author": "interior.demo1",
+      "name": "Interior Demo 1",
+      "image": "feed/f50.jpg",
+      "width": 540,
+      "height": 360,
+      "caption": "Placeholder caption 50.",
+      "likes": 1850,
+      "comments": 50,
+      "age": "5h",
+      "stance": "filler"
+    },
+    {
+      "id": "unit",
+      "kind": "unit"
+    },
+    {
+      "id": "p6",
+      "kind": "post",
+      "author": "fashion.demo7",
+      "name": "Fashion Demo 7",
+      "image": "feed/f07.jpg",
+      "width": 540,
+      "height": 540,
+      "caption": "Placeholder caption 7.",
+      "likes": 259,
+      "comments": 7,
+      "age": "8h",
+      "stance": "filler"
+    },
+    {
+      "id": "p7",
+      "kind": "post",
+      "author": "travel.demo3",
+      "name": "Travel Demo 3",
+      "image": "feed/f35.jpg",
+      "width": 540,
+      "height": 360,
+      "caption": "Placeholder caption 35.",
+      "likes": 1295,
+      "comments": 35,
+      "age": "13h",
+      "stance": "filler"
+    },
+    {
+      "id": "p8",
+      "kind": "post",
+      "author": "family.demo2",
+      "name": "Family Demo 2",
+      "image": "feed/f46.jpg",
+      "width": 540,
+      "height": 540,
+      "caption": "Placeholder caption 46.",
+      "likes": 1702,
+      "comments": 46,
+      "age": "1h",
+      "stance": "filler"
+    },
+    {
+      "id": "p9",
+      "kind": "post",
+      "author": "other.demo7",
+      "name": "Other Demo 7",
+      "image": "feed/f28.jpg",
+      "width": 540,
+      "height": 540,
+      "caption": "Placeholder caption 28.",
+      "likes": 1036,
+      "comments": 28,
+      "age": "6h",
+      "stance": "filler"
+    },
+    {
+      "id": "p10",
+      "kind": "post",
+      "author": "fashion.demo21",
+      "name": "Fashion Demo 21",
+      "image": "feed/f21.jpg",
+      "width": 540,
+      "height": 675,
+      "caption": "Placeholder caption 21.",
+      "likes": 777,
+      "comments": 21,
+      "age": "22h",
+      "stance": "filler"
+    },
+    {
+      "id": "p11",
+      "kind": "post",
+      "author": "food.demo4",
+      "name": "Food Demo 4",
+      "image": "feed/f42.jpg",
+      "width": 540,
+      "height": 675,
+      "caption": "Placeholder caption 42.",
+      "likes": 1554,
+      "comments": 42,
+      "age": "20h",
+      "stance": "filler"
+    }
+  ]
+}

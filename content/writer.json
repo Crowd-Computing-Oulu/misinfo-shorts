@@ -1,0 +1,10 @@
+{
+  "provider": "openrouter",
+  "baseURL": "https://openrouter.ai/api",
+  "apiKeyEnv": "OPENROUTER_API_KEY",
+  "model": "anthropic/claude-opus-5",
+  "effort": "high",
+  "promptVersion": "v2",
+  "promptFile": "prompts/correction-script.v2.md",
+  "articleMaxChars": 40000
+}

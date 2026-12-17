@@ -1,0 +1,264 @@
+/* Designed at 360 to 430 px; wider screens centre the same column at 470 px
+   (instagram.com's feed width). Every tap target is at least 44 px. */
+.page {
+  min-height: 100vh;
+  background: #fafafa;
+  color: #262626;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  padding-bottom: 32px;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  background: #fff;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.logo {
+  font-family: "Brush Script MT", "Snell Roundhand", cursive;
+  font-size: 26px;
+  letter-spacing: 0.5px;
+}
+
+.topIcons {
+  display: flex;
+  gap: 18px;
+}
+
+.topIcons svg {
+  width: 24px;
+  height: 24px;
+}
+
+.column {
+  width: 100%;
+  max-width: 470px;
+  margin: 0 auto;
+}
+
+.post {
+  background: #fff;
+  border-bottom: 1px solid #efefef;
+}
+
+@media (min-width: 640px) {
+  .post {
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    margin: 16px 0;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 4px 0 12px;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.age {
+  color: #737373;
+}
+
+.imageBtn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #efefef;
+  cursor: pointer;
+}
+
+/* Each photo keeps its own ratio, reserved by the img's width, height and
+   inline aspect-ratio so nothing shifts while it loads. */
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.unitBody {
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+  background: #000;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  padding: 4px 6px 0;
+}
+
+.actionBtn {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #262626;
+  cursor: pointer;
+}
+
+.actionBtn svg {
+  width: 24px;
+  height: 24px;
+}
+
+.liked {
+  color: #ed4956;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.likes {
+  padding: 0 12px;
+  font-weight: 600;
+}
+
+/* The 13 px bottom padding keeps the "more" hit area (see .more::before)
+   inside the caption's own box, clear of the comments link below. */
+.caption {
+  padding: 4px 12px 13px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.captionAuthor {
+  font-weight: 600;
+}
+
+.more {
+  position: relative;
+  margin-left: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #737373;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Invisible hit area so the inline "more" button clears 44 px without
+   changing the caption's line box. */
+.more::before {
+  content: "";
+  position: absolute;
+  inset: -13px -8px;
+}
+
+.commentsLink {
+  display: block;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  background: none;
+  color: #737373;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 32px 16px 48px;
+  color: #737373;
+}
+
+.continueBtn {
+  min-height: 44px;
+  padding: 10px 28px;
+  border: 0;
+  border-radius: 22px;
+  background: #0095f6;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.continueBtn:disabled {
+  background: #b2dffc;
+  cursor: default;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal {
+  max-width: 420px;
+  padding: 24px;
+  border-radius: 12px;
+  background: #fff;
+  color: #262626;
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+.modal p {
+  margin-top: 8px;
+}
+
+.modal button {
+  min-height: 44px;
+  margin-top: 16px;
+  padding: 8px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #0095f6;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}

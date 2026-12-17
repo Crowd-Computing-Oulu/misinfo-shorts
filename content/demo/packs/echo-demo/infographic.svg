@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#3d0000"/>
+  <rect x="40" y="40" width="1000" height="1840" fill="none" stroke="#ff6b6b" stroke-width="4" rx="32"/>
+  <text x="540" y="269" fill="#ff6b6b" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" text-anchor="middle" letter-spacing="6">VERDICT: FALSE</text>
+  <text x="540" y="538" fill="#ffffff" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" text-anchor="middle"><tspan x="540" dy="0">This is placeholder</tspan><tspan x="540" dy="72">claim echo</tspan></text>
+  <text x="540" y="742" fill="#d8d8e0" font-family="Helvetica, Arial, sans-serif" font-size="42" text-anchor="middle"><tspan x="540" dy="0">[PLACEHOLDER] This is where the</tspan><tspan x="540" dy="56">fact-check text for claim echo</tspan><tspan x="540" dy="56">goes. The second sentence explains</tspan><tspan x="540" dy="56">the evidence. The third sentence</tspan><tspan x="540" dy="56">says where the claim comes from.</tspan></text>
+  <text x="540" y="1820" fill="#ff6b6b" font-family="Helvetica, Arial, sans-serif" font-size="36" text-anchor="middle">Fact-check: Example Fact-Checker</text>
+  <text x="540" y="1868" fill="#666677" font-family="Helvetica, Arial, sans-serif" font-size="28" text-anchor="middle" letter-spacing="4">PLACEHOLDER</text>
+</svg>

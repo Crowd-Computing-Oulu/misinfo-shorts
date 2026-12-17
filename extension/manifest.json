@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Misinfo Shorts (Research Prototype)",
+  "version": "0.1.0",
+  "description": "Research prototype: shows a short-form fact-check above Google results for known misinformation queries. Sideload only.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/search*", "https://google.com/search*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Misinfo Shorts settings"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["packs/*"],
+      "matches": ["https://www.google.com/*", "https://google.com/*"]
+    }
+  ]
+}

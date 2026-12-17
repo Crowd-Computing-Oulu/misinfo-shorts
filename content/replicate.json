@@ -1,0 +1,9 @@
+{
+  "ttsModel": "minimax/speech-02-hd",
+  "ttsVoice": "English_Wiselady",
+  "avatarModel": "bytedance/omni-human",
+  "imageModel": "google/nano-banana",
+  "presenterImage": "presenter.png",
+  "presenterPrompt": "Portrait photo of a friendly, professional health science communicator in her 30s, looking directly at the camera, shoulders up, neutral softly lit studio background, warm approachable expression, photorealistic, vertical framing",
+  "maxWordsPerChunk": 32
+}

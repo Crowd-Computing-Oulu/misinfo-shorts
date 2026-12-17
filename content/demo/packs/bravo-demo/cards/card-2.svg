@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#16213e"/>
+  <rect x="40" y="40" width="1000" height="1270" fill="none" stroke="#f5a623" stroke-width="4" rx="32"/>
+  <text x="540" y="189" fill="#f5a623" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" text-anchor="middle" letter-spacing="6">FACT 1 / 4</text>
+  <text x="540" y="378" fill="#ffffff" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" text-anchor="middle"></text>
+  <text x="540" y="438" fill="#d8d8e0" font-family="Helvetica, Arial, sans-serif" font-size="42" text-anchor="middle"><tspan x="540" dy="0">[PLACEHOLDER] This is where the</tspan><tspan x="540" dy="56">fact-check text for claim bravo</tspan><tspan x="540" dy="56">goes.</tspan></text>
+  <text x="540" y="1250" fill="#f5a623" font-family="Helvetica, Arial, sans-serif" font-size="36" text-anchor="middle">Fact-check: Example Fact-Checker</text>
+  <text x="540" y="1298" fill="#666677" font-family="Helvetica, Arial, sans-serif" font-size="28" text-anchor="middle" letter-spacing="4">PLACEHOLDER</text>
+</svg>

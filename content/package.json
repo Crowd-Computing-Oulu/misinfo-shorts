@@ -1,0 +1,10 @@
+{
+  "name": "content",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.126.0",
+    "zod": "^4.0.0"
+  }
+}

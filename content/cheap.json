@@ -1,0 +1,10 @@
+{
+  "voiceId": "EXAVITQu4vr4xnSDxMaL",
+  "voiceName": "Sarah - Mature, Reassuring, Confident (ElevenLabs premade)",
+  "ttsModel": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "captionFontSize": 58
+}

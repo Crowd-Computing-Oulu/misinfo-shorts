@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#0f3057"/>
+  <rect x="40" y="40" width="1000" height="1840" fill="none" stroke="#00b4d8" stroke-width="4" rx="32"/>
+  <text x="540" y="269" fill="#00b4d8" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" text-anchor="middle" letter-spacing="6">FACT CHECK</text>
+  <text x="540" y="538" fill="#ffffff" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" text-anchor="middle"><tspan x="540" dy="0">This is placeholder</tspan><tspan x="540" dy="72">claim alpha</tspan></text>
+  <text x="540" y="742" fill="#d8d8e0" font-family="Helvetica, Arial, sans-serif" font-size="42" text-anchor="middle"><tspan x="540" dy="0">Tap to play</tspan></text>
+  <text x="540" y="1820" fill="#00b4d8" font-family="Helvetica, Arial, sans-serif" font-size="36" text-anchor="middle">Fact-check: Example Fact-Checker</text>
+  <text x="540" y="1868" fill="#666677" font-family="Helvetica, Arial, sans-serif" font-size="28" text-anchor="middle" letter-spacing="4">PLACEHOLDER</text>
+</svg>

@@ -1,0 +1,133 @@
+/* Admin palette. The page paints its own background so the body's dark-mode
+   colours never show through, and every token is checked at 4.5:1 or better
+   against the surface it sits on (e2e/admin.spec.ts measures it). */
+.page {
+  --bg: #ffffff;
+  --fg: #1f2430;
+  --muted: #6a7284;
+  --border: #e2e7ee;
+  --chip-bg: #ffffff;
+  --chip-border: #d9dee7;
+
+  flex: 1;
+  width: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    --bg: #121417;
+    --fg: #e6e9ef;
+    --muted: #9099a9;
+    --border: #2c313a;
+    --chip-bg: #1b1f26;
+    --chip-border: #3a404b;
+  }
+}
+
+.inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 32px 20px 80px;
+}
+
+/* Wide tables scroll inside this wrapper, so the page itself never scrolls
+   sideways on a phone. */
+.scroll {
+  overflow-x: auto;
+  margin-bottom: 32px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13.5px;
+}
+
+.cell {
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.mono {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 12.5px;
+  word-break: break-all;
+}
+
+.hint {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin-top: 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.chip {
+  border: 1px solid var(--chip-border);
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13.5px;
+  color: var(--fg);
+  background: var(--chip-bg);
+}
+
+/* The cell balance table sits under a toggle. Twelve rows plus headers filled
+   the first screen, and the summary line already says whether the cells are
+   level. */
+.fold {
+  margin-bottom: 32px;
+}
+
+.fold > summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.fold > summary::before {
+  content: "▸";
+  display: inline-block;
+  width: 1em;
+  color: var(--muted);
+}
+
+.fold[open] > summary::before {
+  content: "▾";
+}
+
+.fold > summary h2 {
+  display: inline;
+}
+
+.fold > summary .hint {
+  margin-left: 8px;
+}
+
+.fold > .scroll {
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .inner {
+    padding: 20px 12px 60px;
+  }
+}

@@ -1,0 +1,225 @@
+.page {
+  min-height: 100vh;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px 80px;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #1f2430;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 14px rgba(20, 30, 50, 0.08);
+  max-width: 720px;
+  width: 100%;
+  padding: 36px 40px;
+  height: fit-content;
+}
+
+.card h1 {
+  font-size: 24px;
+  margin: 0 0 14px;
+}
+
+.card h2 {
+  font-size: 17px;
+  margin: 26px 0 8px;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #3a4150;
+}
+
+.field {
+  margin: 22px 0;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eef0f3;
+}
+
+.fieldLabel {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.likertRow {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.likertRow label {
+  flex: 1;
+  min-width: 64px;
+  text-align: center;
+  font-size: 12px;
+  border: 1px solid #d5dae2;
+  border-radius: 8px;
+  padding: 9px 4px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.likertRow input {
+  display: block;
+  margin: 0 auto 6px;
+}
+
+/* Scale anchors under the boxes. Shown only at phone width, where the boxes
+   are too narrow to carry their own text. */
+.likertAnchors {
+  display: none;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #6a7284;
+  margin-top: 6px;
+}
+
+.radioCol {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.radioCol label {
+  font-size: 14.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 110px;
+  border: 1px solid #d5dae2;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14.5px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.button {
+  background: #1a73e8;
+  color: #fff;
+  border: 0;
+  border-radius: 22px;
+  padding: 12px 34px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 18px;
+}
+
+.button:disabled {
+  background: #c3cad4;
+  cursor: default;
+}
+
+.error {
+  color: #c5221f;
+  font-size: 13.5px;
+  margin-top: 12px;
+}
+
+.consentBox {
+  background: #f7f9fb;
+  border: 1px solid #e2e7ee;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin: 18px 0;
+  max-height: 320px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.checkboxRow {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14.5px;
+  margin-top: 14px;
+}
+
+.debriefItem {
+  border: 1px solid #e2e7ee;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin: 12px 0;
+  font-size: 14.5px;
+}
+
+/* The debrief asks people to follow these, so they must read as links; the
+   global reset strips colour and underline from every anchor. */
+.debriefItem a {
+  color: #1a5fb4;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.verdictTag {
+  display: inline-block;
+  background: #7f1d1d;
+  color: #fecaca;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 2px 10px;
+  margin-right: 8px;
+}
+
+.progress {
+  font-size: 13px;
+  color: #6a7284;
+  margin-bottom: 8px;
+}
+
+/* Phones. The card keeps its content width, the consent text flows in the
+   page instead of a nested scroll box (iOS hides scrollbars, so nothing
+   would show there is more), and every 7-point scale stays one row of seven
+   equal boxes with the anchors underneath, so it still reads as one continuum. */
+@media (max-width: 600px) {
+  .page {
+    padding: 16px 12px 60px;
+  }
+
+  .card {
+    padding: 24px 18px 28px;
+    border-radius: 12px;
+  }
+
+  .consentBox {
+    max-height: none;
+    overflow: visible;
+    padding: 14px 16px;
+  }
+
+  .likertRow {
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+
+  .likertRow label {
+    min-width: 0;
+    padding: 8px 0;
+    font-size: 13px;
+  }
+
+  .likertRow input {
+    margin-bottom: 4px;
+  }
+
+  .likertText {
+    display: none;
+  }
+
+  .likertAnchors {
+    display: flex;
+  }
+}

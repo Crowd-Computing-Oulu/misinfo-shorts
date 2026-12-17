@@ -1,0 +1,57 @@
+{
+  "belief": "\"{claim}\" How believable is this statement to you?",
+  "pre": [
+    {
+      "id": "age",
+      "label": "What is your age bracket?",
+      "type": "radio",
+      "options": [
+        "18-34",
+        "35-54",
+        "55+"
+      ],
+      "required": true
+    },
+    {
+      "id": "demo_scale_1",
+      "label": "Placeholder scale item 1.",
+      "type": "likert7",
+      "required": true
+    },
+    {
+      "id": "demo_scale_2",
+      "label": "Placeholder scale item 2.",
+      "type": "likert7",
+      "required": true
+    }
+  ],
+  "exposure": [
+    {
+      "id": "demo_rating_1",
+      "label": "Placeholder rating item 1.",
+      "type": "likert7",
+      "required": true
+    },
+    {
+      "id": "demo_rating_2",
+      "label": "Placeholder rating item 2.",
+      "type": "likert7",
+      "required": true
+    }
+  ],
+  "post": [
+    {
+      "id": "demo_comment",
+      "label": "Placeholder open question.",
+      "type": "textarea",
+      "required": true
+    },
+    {
+      "id": "attention_check",
+      "label": "To show you are paying attention, please select option 2 for this question.",
+      "type": "likert7",
+      "required": true,
+      "testDefault": "2"
+    }
+  ]
+}

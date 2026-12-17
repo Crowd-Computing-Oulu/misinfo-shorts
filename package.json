@@ -1,0 +1,15 @@
+{
+  "name": "misinfo-shorts",
+  "private": true,
+  "workspaces": ["app", "content", "extension"],
+  "scripts": {
+    "dev": "npm run dev -w app",
+    "build": "npm run build -w app",
+    "test": "npm run test -w app && npm run test:content",
+    "test:content": "node --test content/tools/lib/*.test.mjs && python3 -I content/tools/berd/test_parse_index.py",
+    "validate:packs": "node content/tools/validate.mjs",
+    "deploy:study": "node content/tools/check-private.mjs && railway up --no-gitignore",
+    "make:demo": "CONTENT_SET=demo node content/tools/make-demo.mjs",
+    "sync:packs": "node content/tools/sync-to-app.mjs"
+  }
+}
